@@ -1,0 +1,2339 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1e293b;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.nav-links li:hover {
+  color: #38bdf8;
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Digital Clock */
+
+.clock-container {
+  width: 100%;
+  max-width: 600px;
+  background-color: #1e293b;
+  padding: 50px 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.clock-time {
+  font-size: clamp(40px, 8vw, 80px);
+  color: #38bdf8;
+  margin: 25px 0;
+  font-family: monospace;
+}
+
+.clock-container p {
+  color: #94a3b8;
+}
+.ampm {
+  font-size: 22px;
+  color: #94a3b8;
+}
+
+/* Dynamic Greeting */
+
+.greeting {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  color: #fbbf24;
+}
+
+/* Time Format Buttons */
+
+.format-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.format-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #334155;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.format-buttons button:hover {
+  background-color: #475569;
+}
+
+.format-buttons button.active {
+  background-color: #0284c7;
+}
+
+/* Clock Settings */
+
+.clock-settings {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.clock-settings label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.clock-settings input {
+  width: 16px;
+  height: 16px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+
+/* Navigation Links */
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5e1;
+  padding: 10px 14px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+  background-color: #334155;
+}
+
+.nav-links a.active {
+  background-color: #0284c7;
+  color: white;
+}
+
+/* Back to Home Button */
+
+.home-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.home-link:hover {
+  background-color: #0369a1;
+}
+/* Footer */
+
+/* =========================
+   Alarm Clock
+========================= */
+
+.alarm-container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.alarm-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  color: #38bdf8;
+}
+
+/* Alarm Form */
+
+.alarm-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 25px;
+  background-color: #1e293b;
+  border-radius: 12px;
+}
+
+.alarm-form h3 {
+  margin-bottom: 10px;
+}
+
+.alarm-form label {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.alarm-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background-color: #0f172a;
+  color: white;
+  outline: none;
+  color-scheme: dark;
+}
+
+.alarm-form input:focus {
+  border-color: #38bdf8;
+}
+
+.alarm-form input[type="time"] {
+  font-size: 28px;
+  text-align: center;
+  color: #38bdf8;
+}
+
+/* Add Alarm Button */
+
+.add-alarm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0284c7;
+  color: white;
+  cursor: pointer;
+}
+
+.add-alarm-btn:hover {
+  background-color: #0369a1;
+}
+
+.cancel-alarm-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #475569;
+  color: white;
+  cursor: pointer;
+}
+
+.alarm-error {
+  color: #ef4444;
+  font-size: 13px;
+}
+
+/* Alarm List */
+
+.alarm-list {
+  margin-top: 25px;
+}
+
+.alarm-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.alarm-list-heading span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.empty-alarm {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}
+
+/* Alarm Card */
+
+.alarm-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 12px;
+  background-color: #1e293b;
+  border-radius: 12px;
+}
+
+.alarm-info h2 {
+  color: #38bdf8;
+  font-family: monospace;
+  font-size: 28px;
+}
+
+.alarm-info p {
+  margin-top: 6px;
+  color: #94a3b8;
+  overflow-wrap: anywhere;
+}
+
+.alarm-info {
+  min-width: 0;
+}
+
+.disabled-alarm .alarm-info h2 {
+  color: #64748b;
+}
+
+.alarm-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Edit and Delete Buttons */
+
+.edit-alarm-btn,
+.delete-alarm-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-alarm-btn {
+  color: #38bdf8;
+}
+
+.delete-alarm-btn {
+  color: #ef4444;
+}
+
+/* Toggle Switch */
+
+.alarm-switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.alarm-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.alarm-slider {
+  position: absolute;
+  inset: 0;
+  background-color: #475569;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.alarm-slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.alarm-switch input:checked + .alarm-slider {
+  background-color: #0284c7;
+}
+
+.alarm-switch input:checked + .alarm-slider::before {
+  transform: translateX(20px);
+}
+
+.alarm-switch input:focus-visible + .alarm-slider {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+/* Alarm Ringing Popup */
+
+.alarm-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.ringing-popup {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  background-color: #1e293b;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.ringing-popup h2 {
+  color: #fbbf24;
+  margin-top: 15px;
+}
+
+.ringing-popup h1 {
+  color: #38bdf8;
+  font-size: 42px;
+  font-family: monospace;
+  margin: 20px 0;
+}
+
+.ringing-popup p {
+  color: #cbd5e1;
+  margin-bottom: 15px;
+}
+
+/* Bell Animation */
+
+.ringing-icon {
+  color: #fbbf24;
+  animation: ringBell 0.6s infinite alternate;
+}
+
+@keyframes ringBell {
+  from {
+    transform: rotate(-15deg);
+  }
+
+  to {
+    transform: rotate(15deg);
+  }
+}
+
+/* Ringing Buttons */
+
+.ringing-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.ringing-buttons button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.stop-alarm-btn {
+  background-color: #dc2626;
+}
+
+.stop-alarm-btn:hover {
+  background-color: #b91c1c;
+}
+
+.snooze-alarm-btn {
+  background-color: #0284c7;
+}
+
+.snooze-alarm-btn:hover {
+  background-color: #0369a1;
+}
+
+.snooze-status {
+  display: inline-block;
+  color: #fbbf24;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Alarm Popup Overlay */
+
+.alarm-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+/* Popup Container */
+
+.ringing-popup {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Alarm Bell Icon */
+
+.ringing-icon {
+  color: #fbbf24;
+  margin-bottom: 15px;
+  animation: ringBell 0.5s infinite alternate;
+}
+
+/* Bell Animation */
+
+@keyframes ringBell {
+  from {
+    transform: rotate(-15deg);
+  }
+
+  to {
+    transform: rotate(15deg);
+  }
+}
+
+/* Popup Heading */
+
+.ringing-popup h2 {
+  color: #fbbf24;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+/* Alarm Time */
+
+.ringing-popup h1 {
+  color: #38bdf8;
+  font-size: 42px;
+  font-family: monospace;
+  margin: 20px 0;
+}
+
+/* Alarm Label */
+
+.ringing-popup p {
+  color: #cbd5e1;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Alarm Buttons Container */
+
+.ringing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+/* Common Button Styling */
+
+.ringing-buttons button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Stop Alarm Button */
+
+.stop-alarm-btn {
+  background-color: #dc2626;
+}
+
+.stop-alarm-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Snooze Alarm Button */
+
+.snooze-alarm-btn {
+  background-color: #0284c7;
+}
+
+.snooze-alarm-btn:hover {
+  background-color: #0369a1;
+}
+
+/* Snooze Status */
+
+.snooze-status {
+  display: inline-block;
+  color: #fbbf24;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* Audio Error */
+
+.ringing-popup .alarm-error {
+  color: #ef4444;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+  .ringing-popup {
+    padding: 25px 15px;
+  }
+
+  .ringing-popup h1 {
+    font-size: 32px;
+  }
+
+  .ringing-buttons button {
+    flex: 1;
+  }
+}
+
+
+
+/* =========================
+   Stopwatch
+========================= */
+
+.stopwatch-container {
+  width: 100%;
+  max-width: 650px;
+}
+
+.stopwatch-heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* Stopwatch Card */
+
+.stopwatch-card {
+  background-color: #1e293b;
+  padding: 35px 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Stopwatch Status */
+
+.stopwatch-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #64748b;
+  border-radius: 50%;
+}
+
+.status-dot.running {
+  background-color: #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+
+/* Stopwatch Time */
+
+.stopwatch-time {
+  font-family: monospace;
+  font-size: clamp(28px, 7vw, 65px);
+  color: #38bdf8;
+  margin: 30px 0 10px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.stopwatch-ms {
+  font-size: 0.55em;
+  color: #94a3b8;
+}
+
+.stopwatch-time-label {
+  font-size: 12px;
+  color: #94a3b8;
+  letter-spacing: 2px;
+}
+
+/* Stopwatch Buttons */
+
+.stopwatch-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.stopwatch-buttons button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  min-width: 110px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn {
+  background-color: #16a34a;
+}
+
+.start-btn:hover {
+  background-color: #15803d;
+}
+
+.pause-btn {
+  background-color: #dc2626;
+}
+
+.pause-btn:hover {
+  background-color: #b91c1c;
+}
+
+.lap-btn {
+  background-color: #0284c7;
+}
+
+.lap-btn:hover {
+  background-color: #0369a1;
+}
+
+.reset-btn {
+  background-color: #475569;
+}
+
+.reset-btn:hover {
+  background-color: #334155;
+}
+
+.stopwatch-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Lap History */
+
+.lap-container {
+  margin-top: 25px;
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.lap-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lap-heading span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.empty-lap {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}
+
+/* Lap Table */
+
+.lap-table-wrapper {
+  max-height: 300px;
+  overflow: auto;
+}
+
+.lap-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lap-table th {
+  position: sticky;
+  top: 0;
+  background-color: #1e293b;
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid #475569;
+}
+
+.lap-table td {
+  padding: 15px 8px;
+  border-bottom: 1px solid #334155;
+  font-family: monospace;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.fastest-lap {
+  color: #4ade80;
+}
+
+.slowest-lap {
+  color: #f87171;
+}
+
+.lap-badge {
+  display: block;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+
+
+
+
+
+/* =========================
+   Countdown Timer
+========================= */
+
+.timer-container {
+  width: 100%;
+  max-width: 650px;
+}
+
+.timer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* Timer Form */
+
+.timer-form {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.timer-form h3 {
+  margin-bottom: 20px;
+}
+
+.timer-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.timer-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.timer-input-group label {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.timer-input-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 5px;
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: #38bdf8;
+  font-size: 28px;
+  text-align: center;
+  outline: none;
+}
+
+.timer-input-group input:focus {
+  border-color: #38bdf8;
+}
+
+.timer-input-group input::-webkit-inner-spin-button,
+.timer-input-group input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.timer-input-group input {
+  appearance: textfield;
+}
+
+/* Set Timer Button */
+
+.set-timer-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  background-color: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.set-timer-btn:hover {
+  background-color: #0369a1;
+}
+
+.timer-error {
+  color: #f87171;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Quick Presets */
+
+.timer-presets {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.timer-presets h3 {
+  margin-bottom: 15px;
+}
+
+.preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.preset-buttons button {
+  flex: 1;
+  min-width: 70px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #334155;
+  color: white;
+  cursor: pointer;
+}
+
+.preset-buttons button:hover,
+.preset-buttons .active-preset {
+  background-color: #0284c7;
+}
+
+/* Timer Card */
+
+.timer-card {
+  background-color: #1e293b;
+  padding: 30px 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Circular Progress */
+
+.timer-circle {
+  position: relative;
+  width: 280px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: auto;
+}
+
+.timer-circle svg {
+  width: 100%;
+  height: 100%;
+}
+
+.timer-track {
+  fill: #0f172a;
+  stroke: #334155;
+  stroke-width: 8;
+}
+
+.timer-progress {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+/* Timer Display */
+
+.timer-display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-display h1 {
+  font-family: monospace;
+  font-size: clamp(24px, 6vw, 38px);
+  color: #38bdf8;
+  margin: 15px 0;
+}
+
+.timer-display p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.timer-display .timer-status {
+  color: #4ade80;
+}
+
+/* Timer Controls */
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.timer-buttons button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 110px;
+  padding: 12px 20px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Disabled Buttons */
+
+.timer-container button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.timer-container input:disabled {
+  opacity: 0.6;
+}
+
+
+
+
+
+
+/* =========================
+   World Clock
+========================= */
+
+.world-clock-container {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.world-clock-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* Search Card */
+
+.world-search-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.world-search-wrapper {
+  position: relative;
+}
+
+.world-search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 14px;
+  color: #94a3b8;
+}
+
+.world-search-input:focus-within {
+  border-color: #38bdf8;
+}
+
+.world-search-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+/* Search Results */
+
+.world-search-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.city-search-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px;
+  border: none;
+  border-bottom: 1px solid #334155;
+  background: transparent;
+  color: #38bdf8;
+  text-align: left;
+  cursor: pointer;
+}
+
+.city-search-item:hover {
+  background-color: #1e293b;
+}
+
+.city-search-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.city-search-info h4 {
+  color: white;
+  font-size: 16px;
+}
+
+.city-search-info p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.city-flag {
+  font-size: 30px;
+}
+
+.no-city-found {
+  padding: 20px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+/* Time Format Buttons */
+
+.world-format-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.world-format-buttons button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #334155;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.world-format-buttons button.active {
+  background-color: #0284c7;
+}
+
+/* World Clock List */
+
+.world-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0 20px;
+}
+
+.world-list-heading span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.world-clock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* World Clock Card */
+
+.world-clock-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  border-top: 3px solid transparent;
+  transition: transform 0.3s;
+}
+
+.world-clock-card:hover {
+  transform: translateY(-4px);
+}
+
+.day-card {
+  border-top-color: #fbbf24;
+}
+
+.night-card {
+  border-top-color: #818cf8;
+}
+
+/* City Header */
+
+.world-city-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #334155;
+}
+
+.world-city-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.world-city-info h3 {
+  font-size: 20px;
+}
+
+.world-city-info p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.remove-city-btn {
+  border: none;
+  background: transparent;
+  color: #f87171;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.remove-city-btn:hover {
+  background-color: rgba(239, 68, 68, 0.15);
+}
+
+/* Day and Night Status */
+
+.day-night-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.day-status {
+  color: #fbbf24;
+}
+
+.night-status {
+  color: #a5b4fc;
+}
+
+/* City Time */
+
+.world-city-time {
+  color: #38bdf8;
+  font-family: monospace;
+  font-size: clamp(22px, 3vw, 36px);
+  font-variant-numeric: tabular-nums;
+  margin: 18px 0 12px;
+  white-space: nowrap;
+}
+
+.world-city-date {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.world-timezone {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+/* Empty State */
+
+.empty-world-clock {
+  background-color: #1e293b;
+  border-radius: 15px;
+  padding: 40px 20px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.empty-world-clock p {
+  color: white;
+  margin: 15px 0 8px;
+}
+
+
+
+
+
+/* =========================
+   Analog Clock
+========================= */
+
+.analog-container {
+  width: 100%;
+  max-width: 650px;
+}
+
+.analog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* Clock Card */
+
+.analog-card {
+  background-color: #1e293b;
+  padding: 35px 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Clock Face */
+
+.analog-clock {
+  --clock-bg: #0f172a;
+  --clock-border: #38bdf8;
+  --number-color: #e2e8f0;
+  --mark-color: #64748b;
+  --major-color: #e2e8f0;
+  --hour-color: #e2e8f0;
+  --minute-color: #38bdf8;
+  --second-color: #ef4444;
+
+  width: 320px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  box-sizing: border-box;
+  margin: auto;
+  border: 5px solid var(--clock-border);
+  border-radius: 50%;
+  background-color: var(--clock-bg);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s,
+              border-color 0.3s;
+}
+
+/* Clock Markings */
+
+.clock-mark {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.clock-mark span {
+  position: absolute;
+  top: 2%;
+  left: 50%;
+  width: 1px;
+  height: 3%;
+  transform: translateX(-50%);
+  background-color: var(--mark-color);
+}
+
+.clock-mark.major-mark span {
+  width: 3px;
+  height: 6%;
+  border-radius: 2px;
+  background-color: var(--major-color);
+}
+
+/* Clock Numbers */
+
+.analog-number {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: clamp(18px, 5vw, 25px);
+  font-weight: bold;
+  color: var(--number-color);
+}
+
+/* Clock Hands */
+
+.clock-hand {
+  position: absolute;
+  bottom: 50%;
+  transform-origin: bottom center;
+  border-radius: 10px;
+}
+
+.hour-hand {
+  width: 8px;
+  height: 25%;
+  left: calc(50% - 4px);
+  background-color: var(--hour-color);
+  z-index: 2;
+}
+
+.minute-hand {
+  width: 6px;
+  height: 34%;
+  left: calc(50% - 3px);
+  background-color: var(--minute-color);
+  z-index: 3;
+}
+
+.second-hand {
+  width: 2px;
+  height: 43%;
+  left: calc(50% - 1px);
+  background-color: var(--second-color);
+  z-index: 4;
+}
+
+/* Center Dot */
+
+.clock-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--clock-border);
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+/* Classic Clock Design */
+
+.analog-clock.classic {
+  --clock-bg: #f5e9d4;
+  --clock-border: #a16207;
+  --number-color: #422006;
+  --mark-color: #a16207;
+  --major-color: #78350f;
+  --hour-color: #422006;
+  --minute-color: #78350f;
+  --second-color: #dc2626;
+
+  font-family: Georgia, serif;
+  border-width: 8px;
+}
+
+/* Modern Clock Design */
+
+.analog-clock.modern {
+  box-shadow:
+    0 0 25px rgba(56, 189, 248, 0.15),
+    inset 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Minimal Clock Design */
+
+.analog-clock.minimal {
+  --clock-bg: #1e293b;
+  --clock-border: #64748b;
+
+  border-width: 2px;
+  box-shadow: none;
+}
+
+.analog-clock.minimal .minor-mark {
+  display: none;
+}
+
+.analog-clock.minimal
+.analog-number:not(.main-number) {
+  display: none;
+}
+
+/* Digital Time */
+
+.analog-digital-time {
+  font-family: monospace;
+  font-size: clamp(26px, 6vw, 40px);
+  color: #38bdf8;
+  font-variant-numeric: tabular-nums;
+  margin-top: 30px;
+}
+
+.analog-date {
+  color: #94a3b8;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+/* Customization Settings */
+
+.analog-settings {
+  margin-top: 25px;
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.analog-settings h3 {
+  margin-bottom: 25px;
+}
+
+.analog-setting-group {
+  margin-bottom: 22px;
+}
+
+.analog-setting-group p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.analog-style-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.analog-style-buttons button {
+  flex: 1;
+  min-width: 85px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #334155;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.analog-style-buttons button:hover {
+  background-color: #475569;
+}
+
+.analog-style-buttons button.active {
+  background-color: #0284c7;
+}
+
+.analog-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.analog-checkbox input {
+  width: 17px;
+  height: 17px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+
+
+
+/* =========================
+   Calendar
+========================= */
+
+.calendar-container {
+  width: 100%;
+  max-width: 800px;
+}
+
+.calendar-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* Calendar Card */
+
+.calendar-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* Navigation */
+
+.calendar-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.calendar-nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #334155;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calendar-nav-btn:hover {
+  background-color: #0284c7;
+}
+
+.calendar-selects {
+  display: flex;
+  gap: 10px;
+}
+
+.calendar-selects select {
+  min-width: 0;
+  padding: 10px;
+  background-color: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  cursor: pointer;
+}
+
+.calendar-today-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 8px 22px;
+  border: 1px solid #38bdf8;
+  border-radius: 8px;
+  background: transparent;
+  color: #38bdf8;
+  cursor: pointer;
+}
+
+.calendar-today-btn:hover {
+  background-color: #0284c7;
+  color: white;
+}
+
+/* Weekdays */
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.calendar-weekdays span {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Calendar Grid */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.calendar-day {
+  min-width: 0;
+  min-height: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.calendar-day:hover {
+  background-color: #334155;
+}
+
+.calendar-day.outside-month {
+  color: #64748b;
+  background-color: transparent;
+}
+
+.calendar-day.today {
+  border-color: #38bdf8;
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.calendar-day.selected-day {
+  background-color: #0284c7;
+  color: white;
+  font-weight: bold;
+}
+
+/* Event Indicators */
+
+.calendar-event-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.event-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #94a3b8;
+}
+
+.event-dot.personal {
+  background-color: #4ade80;
+}
+
+.event-dot.work {
+  background-color: #38bdf8;
+}
+
+.event-dot.study {
+  background-color: #a78bfa;
+}
+
+.event-dot.birthday {
+  background-color: #f472b6;
+}
+
+.event-dot.other {
+  background-color: #fbbf24;
+}
+
+.calendar-day.selected-day .event-dot {
+  background-color: white;
+}
+
+/* Events Card */
+
+.calendar-events-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.calendar-events-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.calendar-events-heading p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.calendar-add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background-color: #0284c7;
+  color: white;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.calendar-add-btn:hover {
+  background-color: #0369a1;
+}
+
+/* Event Form */
+
+.calendar-event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.event-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.close-event-form {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.calendar-event-form label {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.calendar-event-form input,
+.calendar-event-form select,
+.calendar-event-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+  color-scheme: dark;
+}
+
+.calendar-event-form input:focus,
+.calendar-event-form select:focus,
+.calendar-event-form textarea:focus {
+  border-color: #38bdf8;
+}
+
+.calendar-event-form textarea {
+  resize: vertical;
+}
+
+.calendar-error {
+  color: #f87171;
+  font-size: 14px;
+}
+
+.event-form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.calendar-save-btn,
+.calendar-cancel-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.calendar-save-btn {
+  background-color: #0284c7;
+}
+
+.calendar-cancel-btn {
+  background-color: #475569;
+}
+
+/* Event List */
+
+.calendar-event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendar-event-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background-color: #0f172a;
+  border-left: 4px solid #94a3b8;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.calendar-event-item.personal {
+  border-left-color: #4ade80;
+}
+
+.calendar-event-item.work {
+  border-left-color: #38bdf8;
+}
+
+.calendar-event-item.study {
+  border-left-color: #a78bfa;
+}
+
+.calendar-event-item.birthday {
+  border-left-color: #f472b6;
+}
+
+.calendar-event-item.other {
+  border-left-color: #fbbf24;
+}
+
+.calendar-event-info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.calendar-event-info h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.calendar-event-info p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+}
+
+.calendar-event-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.calendar-event-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.calendar-event-meta .event-category {
+  padding: 5px 10px;
+  background-color: #334155;
+  border-radius: 5px;
+}
+
+.event-category.personal {
+  color: #4ade80;
+}
+
+.event-category.work {
+  color: #38bdf8;
+}
+
+.event-category.study {
+  color: #a78bfa;
+}
+
+.event-category.birthday {
+  color: #f472b6;
+}
+
+.event-category.other {
+  color: #fbbf24;
+}
+
+/* Edit and Delete Buttons */
+
+.calendar-event-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.calendar-edit-btn,
+.calendar-delete-btn {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calendar-edit-btn {
+  color: #38bdf8;
+}
+
+.calendar-delete-btn {
+  color: #f87171;
+}
+
+.calendar-edit-btn:hover,
+.calendar-delete-btn:hover {
+  background-color: #334155;
+}
+
+/* Empty Events */
+
+.empty-calendar-events {
+  padding: 30px 15px;
+  text-align: center;
+  color: #64748b;
+}
+
+.empty-calendar-events p {
+  color: #cbd5e1;
+  margin: 12px 0 8px;
+}
+
+.empty-calendar-events span {
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e293b;
+  color: #94a3b8;
+}
+
+/* Responsive Design */
+
+/* Compact, horizontally scrollable navigation */
+@media (max-width: 1100px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 16px 10px;
+    min-width: 0;
+  }
+
+  .nav-links {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0 0 6px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #475569 transparent;
+  }
+
+  .nav-links li {
+    flex-shrink: 0;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .nav-links::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .alarm-card {
+    padding: 15px;
+    flex-wrap: wrap;
+  }
+
+  .alarm-info h2 {
+    font-size: 22px;
+  }
+
+  .alarm-actions {
+    gap: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ringing-icon {
+    animation: none;
+  }
+}
+
+/* Responsive Design  Stopwatch*/
+@media (max-width: 480px) {
+  .stopwatch-card {
+    padding: 25px 10px;
+  }
+
+  .stopwatch-buttons {
+    gap: 10px;
+  }
+
+  .stopwatch-buttons button {
+    min-width: 85px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .lap-container {
+    padding: 15px;
+  }
+
+  .lap-table td,
+  .lap-table th {
+    font-size: 12px;
+    padding: 10px 5px;
+  }
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+  .timer-form {
+    padding: 15px;
+  }
+
+  .timer-inputs {
+    gap: 8px;
+  }
+
+  .timer-input-group input {
+    font-size: 22px;
+  }
+
+  .timer-card {
+    padding: 20px 10px;
+  }
+
+  .timer-circle {
+    width: 240px;
+  }
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+  .world-clock-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .world-clock-card {
+    padding: 20px;
+  }
+
+  .world-city-time {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 400px) {
+  .world-search-card {
+    padding: 15px;
+  }
+
+  .world-city-time {
+    font-size: 26px;
+  }
+
+  .world-city-info h3 {
+    font-size: 18px;
+  }
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+  .analog-card {
+    padding: 25px 15px;
+  }
+
+  .analog-clock {
+    width: 260px;
+  }
+
+  .analog-settings {
+    padding: 20px 15px;
+  }
+
+  .analog-style-buttons {
+    gap: 8px;
+  }
+
+  .analog-style-buttons button {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .analog-date {
+    font-size: 14px;
+  }
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .calendar-card,
+  .calendar-events-card {
+    padding: 15px;
+  }
+
+  .calendar-grid {
+    gap: 4px;
+  }
+
+  .calendar-day {
+    min-height: 45px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+
+  .calendar-weekdays span {
+    font-size: 11px;
+  }
+
+  .calendar-selects {
+    gap: 5px;
+  }
+
+  .calendar-selects select {
+    padding: 8px 4px;
+    font-size: 13px;
+  }
+
+  .calendar-events-heading {
+    flex-wrap: wrap;
+  }
+
+  .calendar-event-item {
+    padding: 12px;
+  }
+
+  .calendar-event-actions {
+    gap: 3px;
+  }
+
+  .calendar-event-form {
+    padding: 15px;
+  }
+}
+
+
